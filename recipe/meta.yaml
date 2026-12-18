@@ -1,5 +1,5 @@
 {% set name = "deffcode" %}
-{% set version = "0.3.1" %}
+{% set version = "0.3.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/deffcode-{{ version }}.tar.gz
-  sha256: f4f7fdbcf5ed651006887d7a94b152911be0fdca48ca276b693aa4412d4c8233
+  sha256: d1eb83a354b8c50d95781f39dc11462b626e935cf7ae2ed9afec91a2453a0808
 
 build:
   noarch: python
